@@ -1,0 +1,9 @@
+*
+!*/
+!.gitignore
+!**/*.py
+!**/*.md
+!**/*.png
+data/*
+!data/
+!data/image.png
